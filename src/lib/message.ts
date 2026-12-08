@@ -3,7 +3,7 @@ import { formatNumber, won } from './format'
 
 /** 카카오톡 단톡방에 그대로 붙여넣을 정산 메시지 */
 export function buildMessage(trip: Trip, settlement: Settlement): string {
-  const title = trip.title.trim() || '모임 정산'
+  const title = trip.title.trim() || '모임'
   const lines: string[] = []
 
   lines.push(`💸 ${title} 정산`)

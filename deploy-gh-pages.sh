@@ -15,6 +15,7 @@ npm run build
 echo "▶ gh-pages 브랜치에 커밋 생성"
 prev="$(git ls-remote --heads origin gh-pages | cut -f1)"
 index_file="$(mktemp)"
+rm -f "$index_file"
 tree=$(GIT_INDEX_FILE="$index_file" git --work-tree=dist add -A -f . >/dev/null && GIT_INDEX_FILE="$index_file" git write-tree)
 rm -f "$index_file"
 if [ -n "$prev" ]; then
