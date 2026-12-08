@@ -557,6 +557,55 @@ export default function App() {
         </div>
       </main>
 
+      <section className="info" aria-labelledby="how-title">
+        <h2 id="how-title">정산, 이렇게 하면 끝</h2>
+        <ol className="steps">
+          <li>
+            <strong>참가자 추가</strong>
+            <span>이름을 쉼표로 한 번에 넣어요.</span>
+          </li>
+          <li>
+            <strong>지출 입력</strong>
+            <span>결제자·금액·나눌 사람만 고르면 돼요.</span>
+          </li>
+          <li>
+            <strong>카톡 복사</strong>
+            <span>최소 송금 안내를 단톡방에 붙여넣기.</span>
+          </li>
+        </ol>
+
+        <div className="faq">
+          <details>
+            <summary>1원 단위 나머지는 어떻게 되나요?</summary>
+            <p>
+              나눠떨어지지 않는 금액은 정산 대상자 순서대로 1원씩 더해 배분해요. 그래서 각자 부담액의 합이
+              총 지출과 정확히 같아집니다. (예: 10,000원을 3명이 나누면 3,334 / 3,333 / 3,333원)
+            </p>
+          </details>
+          <details>
+            <summary>일부 인원만 나눠 내는 지출도 되나요?</summary>
+            <p>
+              네. 택시·기념품처럼 일부만 해당되는 지출은 '정산 대상자'에서 그 사람들만 체크하면 그 인원끼리만
+              나눠 부담합니다.
+            </p>
+          </details>
+          <details>
+            <summary>입력한 내용이 서버에 저장되나요?</summary>
+            <p>
+              아니요. 모든 계산은 브라우저 안에서만 하고, 내용은 이 기기의 localStorage에만 저장됩니다. 같은
+              브라우저로 다시 열면 이어서 정리할 수 있어요.
+            </p>
+          </details>
+          <details>
+            <summary>계좌번호는 꼭 넣어야 하나요?</summary>
+            <p>
+              선택이에요. 비우면 송금 안내까지만 나가고, 넣으면 정산 메시지 마지막에 총무 계좌가 함께
+              붙습니다.
+            </p>
+          </details>
+        </div>
+      </section>
+
       <div className="mobile-bar">
         <div>
           <span className="stat-label">총 지출</span>
