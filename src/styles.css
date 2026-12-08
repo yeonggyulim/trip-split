@@ -750,8 +750,7 @@ textarea {
 .preview {
   margin: 8px 0 12px;
   padding: 16px;
-  max-height: 420px;
-  overflow: auto;
+  overflow-x: auto;
   border-radius: 13px;
   background: #0f172a;
   color: #e6ebf5;
